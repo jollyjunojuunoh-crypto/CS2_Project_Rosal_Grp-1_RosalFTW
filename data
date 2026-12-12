@@ -1,0 +1,25 @@
+[
+  {
+    "entry_id": 1,
+    "mood": [
+      {
+        "date: "12-12-2026",
+        "mood_level": "1",
+        "notes": "I felt very sad",
+        "description": "I stubbed my toe"
+      },
+      {
+        "date: "02-02-2026",
+        "mood_level": "5",
+        "notes": "I am so happy",
+        "description": "I met my friends"
+      },
+      {
+        "date: "10-11-2026",
+        "mood_level": "3",
+        "notes": "Bored",
+        "description": "Nothing happened today"
+      }
+    ]
+  }
+]
