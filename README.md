@@ -1,6 +1,3 @@
-# CS2_Project_Rosal_Grp-1_RosalFTW
-Computer Science 2 Project Milestone of Abellana, Cabalda, Caseres, Ko, Rellanos and Richter
-
 # DAILY MOOD TRACKER
 ## RosalFTW - Dhron Abellana, Francis Cabalda, Gaibriel Caseres, Zarea Ko, Nel Rellanos, Sonia Richter
 
